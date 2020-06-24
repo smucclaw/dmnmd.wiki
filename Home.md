@@ -2,7 +2,7 @@ Welcome to the dmnmd wiki!
 
 # DocAssemble Integration
 
-Please use this space to share thoughts about how DocAssemble interviews could be automatically generated from upstream DMN.
+Please use this space to share thoughts about how DocAssemble interviews could be automatically generated from upstream declarative expressions, like decision tables and DMN.
 
 # Other Integrations
 
