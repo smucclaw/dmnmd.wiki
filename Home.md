@@ -1,6 +1,10 @@
 Welcome to the dmnmd wiki!
 
-This is a possible venue for the public to interface with the dmnmd development team.
+# DocAssemble Integration
+
+Please use this space to share thoughts about how DocAssemble interviews could be automatically generated from upstream DMN.
+
+# Product Roadmap
 
 The main README already contains a roadmap for dmnmd development.
 
